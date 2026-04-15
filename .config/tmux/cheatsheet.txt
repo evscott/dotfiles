@@ -1,0 +1,55 @@
+TMUX CHEAT SHEET (current setup)
+
+PREFIX
+- Prefix: Ctrl-b
+- Karabiner:
+  - Tap Caps Lock -> prefix (Ctrl-b)
+  - Tap Right Option -> prefix (Ctrl-b)
+
+HELP
+- Prefix + ?             Open this cheatsheet popup
+- Prefix + F1            List all tmux keybindings
+
+PANES
+- Prefix + -             Split pane top/bottom
+- Prefix + |             Split pane left/right
+- Prefix + h/j/k/l       Move between panes
+- Left Option + h/j/k/l  Move between panes (no prefix)
+- Prefix + H/J/K/L       Resize pane (5 cells each press)
+- Prefix + z             Zoom/unzoom current pane
+
+WINDOWS (tabs at bottom)
+- Prefix + c             New window
+- Prefix + 1..9          Go to window number
+- Prefix + n / p         Next / previous window
+- Prefix + w             Window list
+- Prefix + ,             Rename current window
+
+REORDER WINDOWS
+- Prefix + <             Move current window left
+- Prefix + >             Move current window right
+
+From command prompt (Prefix + :):
+swap-window -t -1   # move current window left
+swap-window -t +1   # move current window right
+swap-window -t 1    # swap with window 1
+swap-window -t 3    # swap with window 3
+
+Also useful:
+- Prefix + . opens "move window to index" prompt (good when moving to an unused index).
+- Prefix + , renames current window (helps keep tabs organized).
+
+LAYOUTS
+- Prefix + =             Even horizontal
+- Prefix + _             Even vertical
+- Prefix + g             Tiled grid
+- Prefix + m             Main vertical
+
+COPY MODE (vim style)
+- Prefix + [             Enter copy mode
+- v                      Start selection
+- y                      Copy selection to macOS clipboard
+
+UTIL
+- Prefix + r             Reload ~/.tmux.conf
+- Prefix + d             Detach session

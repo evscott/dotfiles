@@ -1,0 +1,11 @@
+.DS_Store
+
+# Neovim local metadata
+.config/nvim/.git/
+.config/nvim/.claude/
+
+# Karabiner auto-generated backups
+.config/karabiner/automatic_backups/
+
+# Large local app data that should never be tracked
+.config/raycast/
