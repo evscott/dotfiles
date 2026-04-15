@@ -60,4 +60,4 @@ exec zsh
 ## Notes
 
 - The link script symlinks `~/.config/karabiner/karabiner.json` only, so Karabiner backups stay local.
-- `~/.config/nvim/.git` and `~/.config/nvim/.claude` are left untracked on purpose.
+- `~/.config/nvim/.claude` is left untracked on purpose.

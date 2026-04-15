@@ -1,7 +1,6 @@
 .DS_Store
 
 # Neovim local metadata
-.config/nvim/.git/
 .config/nvim/.claude/
 
 # Karabiner auto-generated backups
