@@ -8,6 +8,7 @@ Tracked files and folders:
 - `.zprofile`
 - `.zshenv`
 - `.p10k.zsh`
+- `.tmux.conf`
 - `.config/nvim`
 - `.config/tmux`
 - `.config/ghostty`
@@ -59,5 +60,6 @@ exec zsh
 
 ## Notes
 
+- `~/.tmux.conf` is a small compatibility shim that sources `~/.config/tmux/tmux.conf`.
 - The link script symlinks `~/.config/karabiner/karabiner.json` only, so Karabiner backups stay local.
 - `~/.config/nvim/.claude` is left untracked on purpose.
